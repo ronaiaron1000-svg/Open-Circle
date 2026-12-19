@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenCircle – Your voice. Your circle.</title>
+<meta name="description" content="Fun personality quizzes, crush tests and friendship tests. No account needed.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html">Open<span>Circle</span></a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="quizzes.html">Quizzes</a>
+    <a href="soon.html?p=Polls">Polls</a>
+    <a href="soon.html?p=Community">Community</a>
+    <a href="soon.html?p=Profile">Profile</a>
+    <a href="soon.html?p=Contact">Contact</a>
+  </nav>
+</div></header>
+<main>
+<div class="wrap">
+  <div class="hero">
+    <h1>OpenCircle</h1>
+    <p class="tag">Your voice. Your circle.</p>
+    <p>Take quick, friendly quizzes about crushes, friendships and your own vibe. No account, no tracking, and the results are just for fun.</p>
+    <div class="row"><a class="btn" href="quizzes.html">Take a quiz</a><a class="btn alt" href="soon.html?p=Community">Meet the community</a></div>
+  </div>
+  <section class="block"><h2>Featured quizzes</h2><p class="sub">Start with a favourite.</p><div class="grid" id="featured"></div></section>
+  <section class="block"><h2>Popular crush tests</h2><p class="sub">Light-hearted, never a verdict on anyone's feelings.</p><div class="grid" id="crush"></div></section>
+  <section class="block"><h2>Recently added</h2><div class="grid" id="recent"></div></section>
+  <section class="block"><h2>A circle for everyone</h2>
+    <p class="sub" style="max-width:60ch">Soon you'll be able to join polls and discussions and meet people who share your interests. Creating an account will be optional and only needed for the community.</p>
+    <a class="btn alt" href="soon.html?p=Community">Learn more</a></section>
+</div>
+</main>
+<footer><div class="wrap"><span>© OpenCircle. Quizzes are for entertainment only.</span><span>No hidden tracking. No cookies.</span></div></footer>
+<script src="js/quizzes-data.js"></script>
+<script src="js/app.js"></script>
+<script>OC.home();</script>
+</body>
+</html>
